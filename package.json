@@ -1,0 +1,47 @@
+{
+  "name": "skip-js",
+  "version": "0.2.0",
+  "description": "面倒な儀式をスキップして、すぐにロジックを書くためのライブラリ",
+  "license": "MIT",
+  "main": "skip.js",
+  "module": "skip.mjs",
+  "types": "skip.d.ts",
+  "exports": {
+    ".": {
+      "types": "./skip.d.ts",
+      "import": "./skip.mjs",
+      "require": "./skip.js",
+      "default": "./skip.js"
+    },
+    "./skip.js": "./skip.js",
+    "./skip.mjs": "./skip.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "skip.js",
+    "skip.mjs",
+    "skip.d.ts",
+    "README.md",
+    "LICENSE",
+    "logo.png"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamthe000/skip-js.git"
+  },
+  "homepage": "https://github.com/iamthe000/skip-js#readme",
+  "bugs": {
+    "url": "https://github.com/iamthe000/skip-js/issues"
+  },
+  "keywords": [
+    "javascript",
+    "javascript-library",
+    "boilerplate"
+  ]
+}
